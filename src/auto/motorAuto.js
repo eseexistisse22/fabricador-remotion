@@ -301,7 +301,7 @@ export function criarMotorAuto(L, DEMOS, video) {
     const r = DEMOS[nome](L, ctx, T, CENA.estados_pecas?.[nome] ?? o.p ?? 1);
     ctx.restore();
     if (REG) { const novo = REG.obj.slice(n0).sort((a, b2) => b2.h - a.h)[0]; if (novo) { novo.w = Math.round(m.w * s * L.AP_k(ctx)); novo.cx = Math.round(L.AP_pt(ctx, x, yb)[0]); } }
-    return { topo: yb - m.h * s, larg: m.w * s, s, tampo: typeof r === "number" ? yb + (r - m.ancora) * s : null };
+    return { base: yb, topo: yb - m.h * s, larg: m.w * s, s, tampo: typeof r === "number" ? yb + (r - m.ancora) * s : null };
   }
   // fraÃ§Ã£o da caixa (x0,y0)-(x1,y1) que aparece na tela; peÃ§a maior que a tela conta sÃ³ a parte que caberia
   function dentroDaTela(ctx, x0, y0, x1, y1) {
@@ -513,8 +513,20 @@ export function criarMotorAuto(L, DEMOS, video) {
       const nome = (c.pecas || [])[0];
       if (nome) {
         const estado = getPieceState(c.nome, nome);
-        drawables.push({ tipo: 'peca', nome: nome, x: c.x ?? 640, yb: 1120, args: { tam: c.tam || 1, surge: c.surge ? surge(t, c) : 1 }, estado, ordem: 0 });
-        // fogo seria desenhado sobre a peÃ§a - mantÃ©m inline
+        const x = c.x ?? 640, fogoEm = c.fogo_em ?? .8;
+        const intensidade = c.fogo ? ease(prog(t, fogoEm, fogoEm + 1.5)) : 0;
+        drawables.push({
+          tipo: "peca", nome, x, yb, estado, ordem: 0,
+          args: { tam: c.tam || 1, surge: c.surge ? surge(t, c) : 1 },
+          depois: intensidade > 0 ? ({ base, topo, larg, s }) => {
+            if (!s || !larg) return;
+            const altura = base - topo;
+            [-.3, 0, .3].forEach((offset, i) => {
+              L.fire(ctx, x + offset * larg, base, larg * .18 * intensidade,
+                altura * (i === 1 ? .65 : .48) * intensidade, t - fogoEm, 3 + i);
+            });
+          } : undefined,
+        });
       }
       // PeÃ§as extras no fundo (yb ~1260-1300)
       (c.pecas || []).slice(1, 3).forEach((n, i) => {
@@ -525,11 +537,6 @@ export function criarMotorAuto(L, DEMOS, video) {
       drawables.push({ tipo: 'pessoa', nome: P(c, 0), x: 170, yb: PE, args: { pose: "apontando", expressao: "feliz", olhar: { x: 1, y: -.4 } }, ordem: 1 });
       drawables.push({ tipo: 'pessoa', nome: P(c, 1), x: 930, yb: 1300, args: { flip: true, olhar: { x: -1, y: -.4 } }, ordem: 1 });
       drawSorted(ctx, drawables, yh, T);
-      // fogo precisa ser desenhado depois do drawSorted sobre o monumento
-      if (nome && c.fogo) {
-        // re-desenhar fogo (precisa do r do monumento)
-        // vamos pular por simplicidade - fogo Ã© efeito decorativo
-      }
       ctx.restore();
     },
     // 4 Interior: parede até o chão (1120); fundo encostado na parede; mesa da frente com objeto em cima
@@ -829,7 +836,8 @@ function drawSorted(ctx, drawables, yh, T) {
   });
   for (const d of sorted) {
     if (d.tipo === 'peca') {
-      peca(ctx, d.nome, d.x, d.yb, yh, T, { ...d.args, p: d.estado });
+      const medida = peca(ctx, d.nome, d.x, d.yb, yh, T, { ...d.args, p: d.estado });
+      d.depois?.(medida);
     } else if (d.tipo === 'pessoa') {
       pessoa(ctx, d.nome, d.x, d.yb, yh, T, d.args);
     } else if (d.tipo === 'fundo') {
