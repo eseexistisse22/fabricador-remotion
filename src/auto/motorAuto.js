@@ -276,6 +276,14 @@ export function criarMotorAuto(L, DEMOS, video) {
   }
   // correÃ§Ã£o da conferÃªncia para esta peÃ§a: classe dela Ã— partes registradas dentro dela
   const aj = (nome, m) => [PECAS[nome].escala, ...new Set((m.partes || []).map((p) => p.tipo))].reduce((f, k) => f * (AJUSTE[k] ?? 1), 1);
+  const escalaPeca = (nome, m, b, medida, k, surge = 1) => b * B * k / medida * surge * aj(nome, m);
+  function pegadaPeca(nome, p) {
+    const ponto = PECAS[nome].pegada;
+    if (!ponto) return { x: p.x, y: p.y - 3.5 * p.s };
+    const m = medir(nome), { b, medida } = alvoB(nome, m);
+    const s = escalaPeca(nome, m, b, medida, p.s / 5.4);
+    return { x: p.x + m.w * s * ponto[0], y: p.y - m.h * s * ponto[1] };
+  }
   // desenha a peÃ§a com o pÃ© (ou a linha d'Ã¡gua) em (x, yb), na escala da perspectiva. Devolve topo, largura e o tampo.
   function peca(ctx, nome, x, yb, yh, T, o = {}) {
     const m = medir(nome), { b, medida } = o.livre ? { b: o.livre, medida: m.h } : alvoB(nome, m, o.tam || 1);
@@ -284,7 +292,7 @@ export function criarMotorAuto(L, DEMOS, video) {
       const k = (b * B * aj(nome, m)) / (PE - yh);   // altura na frente Ã· espaÃ§o atÃ© o horizonte
       if (k > 1 && k * (yb - yh) > yb - TOPO_MIN) yb = Math.max(yh + 20, (k * yh - TOPO_MIN) / (k - 1));
     }
-    const s = (b * B * (o.k ?? fator(yb, yh))) / medida * (o.surge ?? 1) * aj(nome, m);
+    const s = escalaPeca(nome, m, b, medida, o.k ?? fator(yb, yh), o.surge ?? 1);
     if (s <= 0.001) return { topo: yb, larg: 0, s: 0 };
     // dono 22/11 (ERROS_CONHECIDOS: peÃ§a solta cortada): ou aparece pelo menos metade na tela, ou tira
     if (dentroDaTela(ctx, x - m.w * s / 2, yb - m.h * s, x + m.w * s / 2, yb) < (CENA.dentro ?? .5)) return { topo: yb, larg: 0, s: 0 };
@@ -323,7 +331,7 @@ export function criarMotorAuto(L, DEMOS, video) {
     const escala = s * (q.tam || 1);
 
     // Aplica breathing offset e blink
-    const ancoraFixa = Boolean(resto.paradoNoChao || resto.maoDirigida);
+    const ancoraFixa = Boolean(resto.paradoNoChao || resto.maoDirigida || resto.distanciaPassos != null);
     const breathOffset = ancoraFixa ? 0 : getBreathOffset(T);
     const blinkState = getBlinkState(T, Math.round(x));
 
@@ -540,7 +548,7 @@ export function criarMotorAuto(L, DEMOS, video) {
         peca(ctx, n, x - cameraX * L.AL_esc(yc, yh), yc, yh, T, { flip: i % 2 === 1 });
       });
       if (espacial) {
-        desenharInteriorEspacial(ctx, { L, c, t, T, d, peca, pessoa, cameraX, ajuste: AJUSTE.mesa });
+        desenharInteriorEspacial(ctx, { L, c, t, T, d, peca, pessoa, pegadaPeca, cameraX, ajuste: AJUSTE.mesa });
       } else {
         const mesa = peca(ctx, c.mesa, 790, PE, yh, T);
         const sup = mesa.tampo ?? mesa.topo;
@@ -970,7 +978,8 @@ const CENAS = video.cenas.map((c, i) => {
     AJUSTE = c.ajuste_escala || {}; CENA = c; REG = AP;
     ctx.save(); MOLDES[c.molde](ctx, t - a, t, b - a, c); ctx.restore();
     L.desligarApoio(); REG = null;
-    return { cena: i, nome: c.nome || `molde${c.molde}`, ini: AP.ini, yh: AP.yh, sup: AP.sup, obj: AP.obj, cam: L.AP_cam(AP) };
+    return { cena: i, nome: c.nome || `molde${c.molde}`, ini: AP.ini, yh: AP.yh, sup: AP.sup, obj: AP.obj,
+      gestos: AP.gestos || [], cam: L.AP_cam(AP) };
   }
   return { render, apoio, DURACAO: video.duracao, CENAS: CENAS.map(([a, b, c]) => [a, b, c.nome || `molde${c.molde}`]) };
 }

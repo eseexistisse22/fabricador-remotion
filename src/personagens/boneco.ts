@@ -59,6 +59,7 @@ export interface BonecoOpcoes {
   piscando?: boolean;
   espelhar?: boolean;                // vira o boneco para o outro lado
   passada?: { x: number; levantar: number }[];
+  registrarPeApoiado?: (x: number, y: number, rx: number, ry: number, yOriginal: number) => void;
   sombra?: boolean;                  // sombra no chão (padrão true)
   maoDirigida?: { lado: -1 | 1; x: number; y: number }; // posição relativa aos pés, em unidades do boneco
 }
@@ -212,6 +213,7 @@ export function desenharBoneco(ctx: CanvasRenderingContext2D, o: BonecoOpcoes) {
       ctx.fillRect(cx - 3.6, -50, 7.2, 47);
       ctx.beginPath();
       ctx.ellipse(cx + lado * 0.6, M.peY, 5.6, 2.9, 0, 0, Math.PI * 2);
+      if (passo?.levantar === 0) o.registrarPeApoiado?.(cx + lado * 0.6, M.peY, 5.6, 2.9, M.peY + 2.9);
       ctx.fillStyle = sapato;
       ctx.fill();
       ctx.restore();
@@ -224,6 +226,7 @@ export function desenharBoneco(ctx: CanvasRenderingContext2D, o: BonecoOpcoes) {
     }
     ctx.beginPath();
     ctx.ellipse(cx, M.peY, 5.2, 2.7, 0, 0, Math.PI * 2);
+    if (passo?.levantar === 0) o.registrarPeApoiado?.(cx, M.peY, 5.2, 2.7, M.peY + 2.7);
     ctx.fillStyle = CORES.sandalia;
     ctx.fill();
     ctx.restore();

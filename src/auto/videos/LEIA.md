@@ -22,6 +22,9 @@ Cada arquivo `<id>.json` aqui é UM vídeo inteiro, sem código novo. Depois de 
   no fundo e a terceira pode buscar e transportar uma peça. A lista `src/auto/acoesInterior.json` define as peças
   aceitas. A peça deve estar em `pecas` e `em` usa o tempo local da fala. Cenas antigas sem ações usam o mesmo
   piso, perspectiva e sombras com os personagens que já têm.
+- A `pegada` opcional do catálogo posiciona a mão em frações da peça medida pelo motor. O primeiro número é
+  o deslocamento horizontal desde o centro e o segundo é a altura desde o apoio. A conferência gera amostras
+  ao redor de `em` e registra os desvios de contato em `medidas_gestos.json`.
 - `placa` (data, y=300), `rotulo` ("texto" ou {texto, x, y, em} ou lista), `grande` ({texto, x, y, tam, cor, em, ate}),
   `titulo` (texto inteiro em uma lista de um item, com quebra automática; aceita as listas antigas de linhas), `selo` (opcional na cena 0), `efeitos` [brasas, poeira, neve, fumaca, estrelas], `camera` (zoom_in, zoom_out, pan, fixa).
   `nuvens: false` suprime as nuvens automáticas. `chuva_em` começa a chuva no segundo local informado.

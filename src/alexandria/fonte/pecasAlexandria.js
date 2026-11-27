@@ -20,6 +20,10 @@ function AP_obj(ctx, tipo, nome, x, yb, h, w, dx = 0) { if (!AP) return; const [
 // câmera da cena (M0): o conferir.py passa as posições registradas para a tela com ela
 function AP_cam(A) { const m = A && A.M0; return m ? [m.a, m.b, m.c, m.d, m.e, m.f].map(v => Math.round(v * 1e4) / 1e4) : null; }
 function AP_txt(ctx, tipo, texto, x, y, h) { AP_obj(ctx, tipo, String(texto), x, y, h); }
+// Medidas no espaço da cena, antes da ampliação da câmera.
+function AP_gesto(tipo, nome, desvio) {
+  if (AP) (AP.gestos ??= []).push({ tipo, nome, desvio: Math.round(desvio * 100) / 100 });
+}
 const AL_chaoTodo = (ctx, y) => AP_sup(ctx, 'chao', AP_LARGO[0], AP_LARGO[1], y);
 // escala do boneco numa linha de chão yb (frente = 5,4 em y=1405), para desenhar tudo na proporção certa
 const AL_esc = (yb, yh) => 5.4 * (yb - yh) / (1405 - yh);

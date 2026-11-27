@@ -69,7 +69,7 @@ function mesa(ctx, L, projetar, { x, z, w, d, h }) {
   L.AP_obj(ctx, "mesa", "mesa", pe.x, pe.y, h * pe.s, w * pe.s);
 }
 
-export function desenharInteriorEspacial(ctx, { L, c, t, T, d, peca, pessoa, cameraX, ajuste = 1 }) {
+export function desenharInteriorEspacial(ctx, { L, c, t, T, d, peca, pessoa, pegadaPeca, cameraX, ajuste = 1 }) {
   const projetar = (x, h, z) => projecao(x, h, z, cameraX);
   const cenas = [];
   const enfileirar = (z, desenhar) => cenas.push({ z, desenhar });
@@ -99,7 +99,7 @@ export function desenharInteriorEspacial(ctx, { L, c, t, T, d, peca, pessoa, cam
 
   function mao(q, x, z, alvo, flip = false) {
     const p = projetar(x, 0, z);
-    const direcao = flip ? -1 : 1;
+    const direcao = (q.flip ?? flip) ? -1 : 1;
     const escala = p.s * (L.P_CRIANCAS.has(q.quem) ? .7 : 1) * (q.tam || 1);
     const dx = (alvo.x - p.x) * direcao / escala;
     const dy = (alvo.y - p.y) / escala;
@@ -168,7 +168,7 @@ export function desenharInteriorEspacial(ctx, { L, c, t, T, d, peca, pessoa, cam
   const emEntrega = mover ? L.clamp(mover.em ?? d * .58, 0, Math.max(0, d - .58)) : 0;
   const fimDaChegada = Math.max(0, emEntrega - .24);
   const vem = curva(0, fimDaChegada, t);
-  const pegaEm = emEntrega + .04;
+  const pegaEm = emEntrega;
   const sai = curva(pegaEm + .4, d + .12, t);
   const chegada = L.P_CRIANCAS.has(mover?.quem) ? 21 : 14, fundoEntrega = -93;
   const proporcaoEntrega = (L.P_CRIANCAS.has(mover?.quem) ? .7 : 1) * (mover?.tam || 1);
@@ -184,6 +184,7 @@ export function desenharInteriorEspacial(ctx, { L, c, t, T, d, peca, pessoa, cam
   const levar = pecas.indexOf(mover?.peca);
   const arrumar = pecas.indexOf(outraPeca?.peca);
   for (const [i, nome] of pecas.slice(0, 3).entries()) {
+    const pegada = (p) => pegadaPeca(nome, p);
     const estaLonge = i === levar || i === arrumar || (tipo === "escrever" && pessoaDoFundo && nome === "AL_lamparina");
     const m = estaLonge ? mesaDoFundo : mesaDaFrente;
     const xMesa = estaLonge
@@ -198,7 +199,7 @@ export function desenharInteriorEspacial(ctx, { L, c, t, T, d, peca, pessoa, cam
       x += 12 * (1 - progresso);
       h += 4 * Math.sin(Math.PI * progresso);
       const p = projetar(x, h, z);
-      if (t < em + .9) alvoApoio = { x: p.x, y: p.y - 3.5 * p.s };
+      if (t < em + .9) alvoApoio = pegada(p);
       if (progresso > 0 && progresso < 1) contato = mao(pessoas[1], 61, -130, alvoApoio);
     }
     if (i === primeiro && tipo && tipo !== "escrever") {
@@ -208,7 +209,7 @@ export function desenharInteriorEspacial(ctx, { L, c, t, T, d, peca, pessoa, cam
         : curva(inicio, inicio + .48, t) * (1 - curva(inicio + .95, inicio + 1.56, t));
       h += (tipo === "manejar" ? 18 : 11) * movimento;
       const p = projetar(x, h, z);
-      alvoPrincipal = { x: p.x, y: p.y - 3.5 * p.s };
+      alvoPrincipal = pegada(p);
       if (movimento > 0) contato = mao(pessoas[0], escritorX, escritorZ, alvoPrincipal);
     }
     if (i === arrumar && apoio?.acao !== "organizar" && i !== levar) {
@@ -216,27 +217,30 @@ export function desenharInteriorEspacial(ctx, { L, c, t, T, d, peca, pessoa, cam
       const levantar = curva(em, em + .45, t) * (1 - curva(em + .8, em + 1.4, t));
       h += 10 * levantar;
       const p = projetar(x, h, z);
-      alvoApoio = { x: p.x, y: p.y - 3.5 * p.s };
+      alvoApoio = pegada(p);
       if (levantar > 0) contato = mao(pessoas[1], 61, -130, alvoApoio);
     }
     if (i === levar && alcance > 0) {
       const apoioInicial = projetar(xMesa, m.h, zMesa);
-      const alvoInicial = { x: apoioInicial.x, y: apoioInicial.y - 3.5 * apoioInicial.s };
+      const alvoInicial = pegada(apoioInicial);
       const maoInicial = mao(pessoas[2], chegada, fundoEntrega, alvoInicial);
       const alcanca = Math.hypot(maoInicial.x - alvoInicial.x, maoInicial.y - alvoInicial.y) <= 1;
       const pegou = alcanca ? coleta : 0;
       x = L.lerp(x, xEntrega + 6, pegou);
       z = L.lerp(z, fundoEntrega + .8, pegou);
       h = L.lerp(h, alturaCarregada, pegou);
-      const p = projetar(x, h, z), pe = projetar(xEntrega, 0, fundoEntrega);
+      const alvo = pegada(projetar(x, h, z)), pe = projetar(xEntrega, 0, fundoEntrega);
       if (alcanca || sai === 0) {
-        alvoEntrega = { x: L.lerp(pe.x + 15 * pe.s, p.x, alcance), y: L.lerp(pe.y - 45.5 * pe.s, p.y - 3.5 * p.s, alcance) };
+        alvoEntrega = { x: L.lerp(pe.x + 15 * pe.s, alvo.x, alcance), y: L.lerp(pe.y - 45.5 * pe.s, alvo.y, alcance) };
       }
       if (pegou > 0) contato = mao(pessoas[2], xEntrega, fundoEntrega, alvoEntrega, sai > 0);
     }
 
     let p = projetar(x, h, z);
-    if (contato && Math.hypot(contato.x - p.x, contato.y - (p.y - 3.5 * p.s)) > 1) {
+    const alvo = pegada(p);
+    const desvio = contato && Math.hypot(contato.x - alvo.x, contato.y - alvo.y);
+    if (contato) L.AP_gesto("mao", nome, desvio);
+    if (desvio > 4) {
       // A mão respeita o alcance do braço. Se não chegar, a peça fica no tampo.
       contato = null;
       x = xMesa;
@@ -251,7 +255,8 @@ export function desenharInteriorEspacial(ctx, { L, c, t, T, d, peca, pessoa, cam
     if (visibilidade <= .001) continue;
     enfileirar(z + (contato && i === levar ? .25 : 15), () => {
       if (contato) {
-        L.AP_sup(ctx, "mao", contato.x - 7, contato.x + 7, contato.y + 3.5 * p.s, contato.base);
+        const base = contato.y + p.y - alvo.y;
+        L.AP_sup(ctx, "mao", contato.x - 7 + p.x - alvo.x, contato.x + 7 + p.x - alvo.x, base, contato.base);
       } else {
         const esq = projetar(m.x - m.w / 2, h, z), dir = projetar(m.x + m.w / 2, h, z);
         L.AP_sup(ctx, "linha", esq.x, dir.x, p.y, pe.y);

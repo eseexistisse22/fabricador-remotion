@@ -21,7 +21,13 @@ function P_b(ctx, x, y, s, nome, o = {}) {
     const balanco = fase - 1;
     return { x: apoio * (balanco - .5), levantar: 2.2 * Math.sin(Math.PI * balanco) };
   });
-  BN.desenharBoneco(ctx, Object.assign({}, base, resto, { x, y: yy, escala: s, espelhar: flip, passada,
+  const chao = AP && passada ? { y: AP_pt(ctx, x, y)[1], s: AP_k(ctx) * s } : null;
+  const registrarPeApoiado = chao ? (px, py, rx, ry, original) => {
+    const m = AP_m(ctx), centro = AP_pt(ctx, px, py)[1];
+    const sola = centro + Math.hypot(m.b * rx, m.d * ry);
+    AP_gesto("pe", nome, Math.abs(sola - (chao.y + original * chao.s)));
+  } : undefined;
+  BN.desenharBoneco(ctx, Object.assign({}, base, resto, { x, y: yy, escala: s, espelhar: flip, passada, registrarPeApoiado,
     piscando: (Math.floor(f) + seed * 37) % 105 < 3, roupa: Object.assign({}, base.roupa, roupa) }));
   AP_obj(ctx, P_CRIANCAS.has(nome) ? 'crianca' : 'pessoa', nome, x, y, 100 * s);
   return { x, y: yy, s, d: flip ? -1 : 1 };
