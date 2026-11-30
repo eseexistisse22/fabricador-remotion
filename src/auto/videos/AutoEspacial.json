@@ -1,0 +1,1237 @@
+{
+ "id": "AutoEspacial",
+ "audio": "espacial/espacial_audio.m4a",
+ "duracao": 112.61,
+ "titulo": "E se a corrida espacial nunca tivesse acontecido?",
+ "caps": [
+  [
+   4.89,
+   6.34,
+   "IMAGINE AVIÕES GIGANTESCOS",
+   1
+  ],
+  [
+   6.34,
+   7.66,
+   "NAVEGANDO APENAS COM MAPAS",
+   0
+  ],
+  [
+   7.66,
+   8.57,
+   "DE PAPEL E TORRES",
+   0
+  ],
+  [
+   8.57,
+   9.18,
+   "DE RÁDIO.",
+   0
+  ],
+  [
+   9.81,
+   10.81,
+   "NA NOSSA HISTÓRIA,",
+   0
+  ],
+  [
+   10.81,
+   12.37,
+   "EM 1961,",
+   0
+  ],
+  [
+   12.49,
+   13.46,
+   "YURI GAGARIN TORNOU-SE",
+   1
+  ],
+  [
+   13.46,
+   14.14,
+   "O PRIMEIRO HUMANO",
+   0
+  ],
+  [
+   14.14,
+   14.85,
+   "NO ESPAÇO.",
+   0
+  ],
+  [
+   15.48,
+   16.71,
+   "ELE PILOTOU A ESPAÇONAVE",
+   1
+  ],
+  [
+   16.71,
+   17.77,
+   "VOSTOK 1 LANÇADA",
+   0
+  ],
+  [
+   17.77,
+   19.09,
+   "PELA UNIÃO SOVIÉTICA.",
+   0
+  ],
+  [
+   19.72,
+   20.62,
+   "E SE A ESPAÇONAVE",
+   1
+  ],
+  [
+   20.62,
+   21.52,
+   "DE GAGARIN CAÍSSE",
+   0
+  ],
+  [
+   21.52,
+   22.39,
+   "ANTES DE COMPLETAR",
+   0
+  ],
+  [
+   22.39,
+   23.3,
+   "SEU PRIMEIRO VOO?",
+   0
+  ],
+  [
+   23.94,
+   25.69,
+   "EM 1969,",
+   0
+  ],
+  [
+   25.79,
+   26.91,
+   "ORÇAMENTOS MILITARES",
+   1
+  ],
+  [
+   26.91,
+   28.71,
+   "DE EUA E URSS",
+   0
+  ],
+  [
+   28.71,
+   30.51,
+   "FINANCIAM CABOS SUBMARINOS.",
+   0
+  ],
+  [
+   31.14,
+   32.41,
+   "IMENSOS NAVIOS LANÇAM",
+   0
+  ],
+  [
+   32.41,
+   33.33,
+   "QUILÔMETROS DE FIOS",
+   1
+  ],
+  [
+   33.33,
+   34.37,
+   "DE COBRE NOS OCEANOS",
+   0
+  ],
+  [
+   34.37,
+   35.26,
+   "AGITADOS.",
+   0
+  ],
+  [
+   35.89,
+   36.54,
+   "E VOCÊ,",
+   0
+  ],
+  [
+   36.66,
+   37.69,
+   "UM OPERADOR DE RÁDIO",
+   1
+  ],
+  [
+   37.69,
+   38.36,
+   "NA COSTA,",
+   0
+  ],
+  [
+   38.36,
+   39.3,
+   "GUIA NAVIOS USANDO",
+   0
+  ],
+  [
+   39.3,
+   40.66,
+   "APENAS CÓDIGO MORSE.",
+   0
+  ],
+  [
+   41.29,
+   43.12,
+   "EM 1985,",
+   0
+  ],
+  [
+   43.12,
+   44.23,
+   "A AVIAÇÃO COMERCIAL",
+   0
+  ],
+  [
+   44.23,
+   45.06,
+   "DEPENDE DE TORRES",
+   0
+  ],
+  [
+   45.06,
+   46.21,
+   "DE RÁDIO TERRESTRES.",
+   1
+  ],
+  [
+   46.84,
+   48.28,
+   "PILOTOS CONSULTAM MAPAS",
+   1
+  ],
+  [
+   48.28,
+   49.17,
+   "DE PAPEL PARA GUIAR",
+   0
+  ],
+  [
+   49.17,
+   50.54,
+   "SEUS AVIÕES PELO CÉU.",
+   0
+  ],
+  [
+   51.17,
+   52.97,
+   "EM 1995,",
+   0
+  ],
+  [
+   52.97,
+   54.06,
+   "GRANDES REDES DE FIOS",
+   0
+  ],
+  [
+   54.06,
+   54.81,
+   "DE FIBRA ÓPTICA",
+   0
+  ],
+  [
+   54.81,
+   56.16,
+   "CONECTAM CONTINENTES.",
+   1
+  ],
+  [
+   56.79,
+   57.95,
+   "A COMUNICAÇÃO GLOBAL",
+   0
+  ],
+  [
+   57.95,
+   59.4,
+   "VIA SATÉLITE SIMPLESMENTE",
+   1
+  ],
+  [
+   59.4,
+   60.73,
+   "NÃO EXISTE NESTE MUNDO.",
+   0
+  ],
+  [
+   61.37,
+   62.41,
+   "EM 2005,",
+   0
+  ],
+  [
+   62.41,
+   63.47,
+   "A AGRICULTURA DEPENDE",
+   1
+  ],
+  [
+   63.47,
+   64.55,
+   "DE SENSORES TERRESTRES",
+   0
+  ],
+  [
+   64.55,
+   65.76,
+   "E RADARES FIXOS.",
+   0
+  ],
+  [
+   66.39,
+   67.63,
+   "A FALTA DE MONITORAMENTO",
+   1
+  ],
+  [
+   67.63,
+   68.9,
+   "ORBITAL LIMITA A PRODUÇÃO",
+   0
+  ],
+  [
+   68.9,
+   69.75,
+   "DE ALIMENTOS.",
+   0
+  ],
+  [
+   70.38,
+   71.57,
+   "EM 2010,",
+   0
+  ],
+  [
+   71.57,
+   72.46,
+   "A MINERAÇÃO FOCA",
+   1
+  ],
+  [
+   72.46,
+   73.49,
+   "NO FUNDO DOS OCEANOS",
+   0
+  ],
+  [
+   73.49,
+   74.3,
+   "PROFUNDOS.",
+   0
+  ],
+  [
+   74.94,
+   75.81,
+   "CIDADES DE AÇO",
+   0
+  ],
+  [
+   75.81,
+   76.87,
+   "OPERADAS POR ROBÔS",
+   1
+  ],
+  [
+   76.87,
+   77.97,
+   "PESADOS SURGEM SOB",
+   0
+  ],
+  [
+   77.97,
+   78.73,
+   "AS ÁGUAS.",
+   0
+  ],
+  [
+   79.37,
+   80.53,
+   "SUBMARINOS DE GUERRA",
+   1
+  ],
+  [
+   80.53,
+   81.49,
+   "PROTEGEM AS ROTAS",
+   0
+  ],
+  [
+   81.49,
+   82.62,
+   "DE MINERAIS RAROS.",
+   0
+  ],
+  [
+   83.25,
+   83.75,
+   "HOJE,",
+   0
+  ],
+  [
+   83.87,
+   85.04,
+   "VOCÊ USA UM TELEFONE",
+   0
+  ],
+  [
+   85.04,
+   85.86,
+   "PÚBLICO COM FIO",
+   0
+  ],
+  [
+   85.86,
+   86.54,
+   "SOBRE OS TÚNEIS",
+   0
+  ],
+  [
+   86.54,
+   87.8,
+   "DE CABOS DA METRÓPOLE.",
+   1
+  ],
+  [
+   88.44,
+   89.62,
+   "VOCÊ CONSULTA UM MAPA",
+   1
+  ],
+  [
+   89.62,
+   90.44,
+   "DE PAPEL DOBRADO",
+   0
+  ],
+  [
+   90.44,
+   91.11,
+   "E EMBARCA NUM",
+   0
+  ],
+  [
+   91.11,
+   92.02,
+   "ÔNIBUS COM ANTENA",
+   0
+  ],
+  [
+   92.02,
+   92.64,
+   "DE RÁDIO.",
+   0
+  ],
+  [
+   93.28,
+   94.46,
+   "OS SUBMARINOS VOLTAM",
+   1
+  ],
+  [
+   94.46,
+   95.56,
+   "AO CAIS COM OS PORÕES",
+   0
+  ],
+  [
+   95.56,
+   97.01,
+   "QUASE VAZIOS DE MINÉRIO.",
+   0
+  ],
+  [
+   97.64,
+   98.73,
+   "QUAL MISSÃO AS EQUIPES",
+   0
+  ],
+  [
+   98.73,
+   99.47,
+   "DO PORTO DEVEM",
+   0
+  ],
+  [
+   99.47,
+   100.38,
+   "PREPARAR AGORA?",
+   1
+  ],
+  [
+   101.02,
+   101.37,
+   "UM:",
+   0
+  ],
+  [
+   101.49,
+   102.4,
+   "LANÇAR UM FOGUETE",
+   1
+  ],
+  [
+   102.4,
+   103.36,
+   "RUMO À ÓRBITA.",
+   0
+  ],
+  [
+   103.99,
+   104.52,
+   "DOIS:",
+   0
+  ],
+  [
+   104.63,
+   105.87,
+   "ESCAVAR NOVAS JAZIDAS",
+   1
+  ],
+  [
+   105.87,
+   106.75,
+   "NO FUNDO DO MAR.",
+   0
+  ],
+  [
+   107.38,
+   108.88,
+   "COMENTA 1 OU 2!",
+   1
+  ]
+ ],
+ "cenas": [
+  {
+   "ini": 0.0,
+   "fim": 4.8,
+   "molde": 11,
+   "nome": "radio",
+   "ceu": "dia",
+   "chao": "terra",
+   "fundo": [
+    "pine",
+    "AL_montanha"
+   ],
+   "pecas": [
+    "torreVigia",
+    "AL_casa"
+   ],
+   "agua": false,
+   "pessoas": [
+    {
+     "quem": "voceHoje",
+     "expressao": "pensando",
+     "pose": "bracosAoLado"
+    }
+   ],
+   "camera": "fixa",
+   "titulo": [
+    "E SE A CORRIDA ESPACIAL NUNCA TIVESSE ACONTECIDO?"
+   ],
+   "corte_direto": true
+  },
+  {
+   "ini": 4.8,
+   "fim": 9.42,
+   "molde": 6,
+   "nome": "navegacao",
+   "ceu": "dia",
+   "chao": "terra",
+   "fundo": [
+    "pine",
+    "AL_montanha"
+   ],
+   "pecas": [
+    "plataforma_estacao",
+    "sacola_amarela"
+   ],
+   "estrada": true,
+   "pessoas": [
+    {
+     "quem": "voceHoje",
+     "expressao": "pensando",
+     "pose": "apontando"
+    }
+   ],
+   "sai_em": 1.539,
+   "rotulo": {
+    "texto": "MAPAS DE PAPEL",
+    "x": 540,
+    "y": 760,
+    "em": 2.527
+   },
+   "camera": "pan",
+   "corte_direto": true,
+   "ajuste_escala": {
+    "pessoa": 4.9652
+   },
+   "dentro": 0.8,
+   "arvores": false,
+   "chao_claro": true
+  },
+  {
+   "ini": 9.42,
+   "fim": 15.09,
+   "molde": 7,
+   "nome": "gagarin",
+   "ceu": "noite",
+   "chao": "cinza",
+   "fundo": [
+    "plataforma_estacao"
+   ],
+   "pecas": [
+    "AL_rocha"
+   ],
+   "no_ceu": [
+    "AL_constelacoes"
+   ],
+   "pessoas": [
+    {
+     "quem": "pedro",
+     "expressao": "surpreso",
+     "pose": "bracosAoLado"
+    }
+   ],
+   "rotulo": {
+    "texto": "YURI GAGARIN",
+    "x": 540,
+    "y": 1000,
+    "em": 3.073
+   },
+   "camera": "fixa",
+   "corte_direto": true,
+   "dentro": 0.8,
+   "arvores": false,
+   "chao_claro": true
+  },
+  {
+   "ini": 15.09,
+   "fim": 19.33,
+   "molde": 3,
+   "nome": "vostok",
+   "ceu": "noite",
+   "chao": "cinza",
+   "fundo": [],
+   "pecas": [
+    "rocket",
+    "braco_puxando_freio"
+   ],
+   "surge": true,
+   "pessoas": [
+    {
+     "quem": "pedro",
+     "expressao": "pensando",
+     "pose": "bracosAoLado"
+    }
+   ],
+   "surge_em": 2.165,
+   "rotulo": {
+    "texto": "VOSTOK 1",
+    "x": 540,
+    "y": 760,
+    "em": 1.619
+   },
+   "camera": "fixa",
+   "corte_direto": true,
+   "chao_claro": true
+  },
+  {
+   "ini": 19.33,
+   "fim": 23.54,
+   "molde": 1,
+   "nome": "queda",
+   "ceu": "cinza",
+   "chao": "cinza",
+   "fundo": [
+    "AL_montanha"
+   ],
+   "pecas": [
+    "AL_rocha"
+   ],
+   "pessoas": [
+    "voceHoje"
+   ],
+   "grande": {
+    "texto": "?",
+    "em": 1.697,
+    "ate": 3.91
+   },
+   "camera": "pan",
+   "corte_direto": true,
+   "dentro": 0.8,
+   "arvores": false
+  },
+  {
+   "ini": 23.54,
+   "fim": 30.75,
+   "molde": 8,
+   "nome": "cabos",
+   "ceu": "dia",
+   "chao": "pedra",
+   "parede": "clara",
+   "mapa": "globe",
+   "pontos": [
+    [
+     0.25,
+     0.37,
+     "EUA"
+    ],
+    [
+     0.74,
+     0.28,
+     "URSS"
+    ]
+   ],
+   "rotulo": {
+    "texto": "CABOS SUBMARINOS",
+    "x": 540,
+    "y": 260,
+    "em": 5.703
+   },
+   "camera": "fixa",
+   "corte_direto": true
+  },
+  {
+   "ini": 30.75,
+   "fim": 35.5,
+   "molde": 6,
+   "nome": "cobre",
+   "ceu": "cinza",
+   "chao": "pedra",
+   "fundo": [],
+   "pecas": [
+    "caravela",
+    "placasCobre"
+   ],
+   "pessoas": [
+    {
+     "quem": "ana",
+     "expressao": "pensando",
+     "pose": "apontando"
+    }
+   ],
+   "sai_em": 1.266,
+   "rotulo": {
+    "texto": "FIOS DE COBRE",
+    "x": 540,
+    "y": 760,
+    "em": 2.289
+   },
+   "camera": "pan",
+   "corte_direto": true,
+   "dentro": 0.8,
+   "arvores": false
+  },
+  {
+   "ini": 35.5,
+   "fim": 40.9,
+   "molde": 4,
+   "nome": "morse",
+   "ceu": "cinza",
+   "chao": "madeira",
+   "parede": "clara",
+   "fundo": [
+    "AL_cavalete"
+   ],
+   "pecas": [
+    "AL_rolo",
+    "aparelhoMensagem"
+   ],
+   "pessoas": [
+    {
+     "quem": "voceHoje",
+     "expressao": "pensando",
+     "pose": "segurando",
+     "acao": "escrever",
+     "peca": "AL_rolo",
+     "em": 2.857
+    }
+   ],
+   "rotulo": {
+    "texto": "CÓDIGO MORSE",
+    "x": 540,
+    "y": 760,
+    "em": 4.209
+   },
+   "camera": "fixa",
+   "corte_direto": true
+  },
+  {
+   "ini": 40.9,
+   "fim": 46.45,
+   "molde": 3,
+   "nome": "torre",
+   "ceu": "dia",
+   "chao": "terra",
+   "fundo": [
+    "pine",
+    "AL_montanha"
+   ],
+   "pecas": [
+    "torreVigia",
+    "AL_lente"
+   ],
+   "surge": true,
+   "pessoas": [
+    {
+     "quem": "voceHoje",
+     "expressao": "pensando",
+     "pose": "apontando"
+    }
+   ],
+   "surge_em": 3.855,
+   "rotulo": {
+    "texto": "TORRES DE RÁDIO",
+    "x": 540,
+    "y": 760,
+    "em": 3.855
+   },
+   "camera": "fixa",
+   "corte_direto": true,
+   "dentro": 0.8,
+   "arvores": false
+  },
+  {
+   "ini": 46.45,
+   "fim": 50.78,
+   "molde": 4,
+   "nome": "mapas",
+   "ceu": "dia",
+   "chao": "cinza",
+   "parede": "hoje",
+   "fundo": [
+    "AL_cavalete"
+   ],
+   "pecas": [
+    "AL_rolo",
+    "aparelhoMensagem"
+   ],
+   "pessoas": [
+    {
+     "quem": "bia",
+     "expressao": "pensando",
+     "pose": "segurando",
+     "acao": "examinar",
+     "peca": "AL_rolo",
+     "em": 0.918
+    }
+   ],
+   "rotulo": {
+    "texto": "MAPAS DE PAPEL",
+    "x": 540,
+    "y": 760,
+    "em": 1.475
+   },
+   "camera": "fixa",
+   "corte_direto": true,
+   "dentro": 0.8,
+   "arvores": false
+  },
+  {
+   "ini": 50.78,
+   "fim": 56.4,
+   "molde": 8,
+   "nome": "fibra",
+   "ceu": "dia",
+   "chao": "pedra",
+   "parede": "clara",
+   "mapa": "globe",
+   "pontos": [
+    [
+     0.23,
+     0.38,
+     "AMÉRICA"
+    ],
+    [
+     0.49,
+     0.33,
+     "EUROPA"
+    ],
+    [
+     0.52,
+     0.6,
+     "ÁFRICA"
+    ],
+    [
+     0.74,
+     0.43,
+     "ÁSIA"
+    ]
+   ],
+   "rotulo": {
+    "texto": "FIBRA ÓPTICA",
+    "x": 540,
+    "y": 260,
+    "em": 3.384
+   },
+   "camera": "fixa",
+   "corte_direto": true,
+   "chao_claro": true
+  },
+  {
+   "ini": 56.4,
+   "fim": 60.98,
+   "molde": 10,
+   "nome": "orbita",
+   "ceu": "noite",
+   "chao": "cinza",
+   "antes": {
+    "pecas": [
+     "rocket"
+    ],
+    "pessoa": "voceHoje",
+    "ceu": "noite",
+    "chao": "cinza",
+    "rotulo": "NOSSA HISTÓRIA"
+   },
+   "depois": {
+    "pecas": [
+     "torreVigia"
+    ],
+    "pessoa": "voceHoje",
+    "ceu": "noite",
+    "chao": "cinza",
+    "rotulo": "NESTE MUNDO"
+   },
+   "rotulo": {
+    "texto": "VIA SATÉLITE",
+    "x": 540,
+    "y": 760,
+    "em": 1.548
+   },
+   "camera": "fixa",
+   "corte_direto": true
+  },
+  {
+   "ini": 60.98,
+   "fim": 66.0,
+   "molde": 3,
+   "nome": "radares",
+   "ceu": "dia",
+   "chao": "terra",
+   "fundo": [
+    "pine"
+   ],
+   "pecas": [
+    "torreRaios",
+    "AL_rolo",
+    "bomba"
+   ],
+   "surge": true,
+   "surge_em": 3.672,
+   "rotulo": {
+    "texto": "RADARES FIXOS",
+    "x": 540,
+    "y": 760,
+    "em": 3.672
+   },
+   "camera": "fixa",
+   "corte_direto": true,
+   "dentro": 0.8,
+   "arvores": false
+  },
+  {
+   "ini": 66.0,
+   "fim": 69.99,
+   "molde": 9,
+   "nome": "alimentos",
+   "ceu": "dia",
+   "chao": "terra",
+   "pecas": [
+    "cestaMilho"
+   ],
+   "pessoas": [
+    {
+     "quem": "joao",
+     "expressao": "triste",
+     "pose": "bracosAoLado"
+    }
+   ],
+   "surge_em": 2.016,
+   "rotulo": {
+    "texto": "PRODUÇÃO DE ALIMENTOS",
+    "x": 540,
+    "y": 300,
+    "em": 2.436
+   },
+   "camera": "fixa",
+   "corte_direto": true
+  },
+  {
+   "ini": 69.99,
+   "fim": 74.54,
+   "molde": 4,
+   "nome": "mineracao",
+   "ceu": "frio",
+   "chao": "cinza",
+   "parede": "escura",
+   "fundo": [
+    "AL_cavalete"
+   ],
+   "pecas": [
+    "placasCobre",
+    "bomba"
+   ],
+   "pessoas": [
+    {
+     "quem": "ana",
+     "expressao": "pensando",
+     "pose": "segurando",
+     "acao": "examinar",
+     "peca": "placasCobre",
+     "em": 2.174
+    }
+   ],
+   "rotulo": {
+    "texto": "FUNDO DOS OCEANOS",
+    "x": 540,
+    "y": 760,
+    "em": 2.571
+   },
+   "camera": "fixa",
+   "corte_direto": true,
+   "dentro": 0.8,
+   "arvores": false,
+   "chao_claro": true
+  },
+  {
+   "ini": 74.54,
+   "fim": 78.98,
+   "molde": 3,
+   "nome": "cidades",
+   "ceu": "frio",
+   "chao": "pedra",
+   "fundo": [],
+   "pecas": [
+    "AL_predio",
+    "bomba"
+   ],
+   "surge": true,
+   "surge_em": 2.817,
+   "rotulo": {
+    "texto": "CIDADES DE AÇO",
+    "x": 540,
+    "y": 760,
+    "em": 0.396
+   },
+   "camera": "fixa",
+   "corte_direto": true,
+   "dentro": 0.8,
+   "arvores": false
+  },
+  {
+   "ini": 78.98,
+   "fim": 82.86,
+   "molde": 8,
+   "nome": "rotas",
+   "ceu": "frio",
+   "chao": "pedra",
+   "parede": "escura",
+   "mapa": "VK_mapa",
+   "pontos": [
+    [
+     0.5,
+     0.67,
+     "MINERAIS RAROS"
+    ],
+    [
+     0.37,
+     0.55,
+     "ROTA"
+    ],
+    [
+     0.24,
+     0.44,
+     "CAIS"
+    ]
+   ],
+   "pessoas": [
+    {
+     "quem": "ana",
+     "expressao": "pensando",
+     "pose": "apontando"
+    }
+   ],
+   "rotulo": {
+    "texto": "MINERAIS RAROS",
+    "x": 540,
+    "y": 260,
+    "em": 2.604
+   },
+   "camera": "fixa",
+   "corte_direto": true
+  },
+  {
+   "ini": 82.86,
+   "fim": 88.04,
+   "molde": 4,
+   "nome": "telefone",
+   "ceu": "cinza",
+   "chao": "rua",
+   "parede": "hoje",
+   "fundo": [
+    "AL_cavalete"
+   ],
+   "pecas": [
+    "aparelhoMensagem",
+    "AL_rolo"
+   ],
+   "pessoas": [
+    {
+     "quem": "voceHoje",
+     "expressao": "pensando",
+     "pose": "segurando",
+     "acao": "examinar",
+     "peca": "AL_rolo",
+     "em": 1.349
+    }
+   ],
+   "rotulo": {
+    "texto": "TÚNEIS DE CABOS",
+    "x": 540,
+    "y": 760,
+    "em": 3.338
+   },
+   "camera": "fixa",
+   "corte_direto": true,
+   "dentro": 0.8,
+   "arvores": false
+  },
+  {
+   "ini": 88.04,
+   "fim": 92.88,
+   "molde": 1,
+   "nome": "embarque",
+   "ceu": "cinza",
+   "chao": "rua",
+   "fundo": [
+    "plataforma_estacao"
+   ],
+   "pecas": [
+    "onibus",
+    "AL_cavalete"
+   ],
+   "pessoas": [
+    {
+     "quem": "voceHoje",
+     "expressao": "pensando",
+     "pose": "bracosAoLado"
+    }
+   ],
+   "rotulo": {
+    "texto": "MAPA DE PAPEL",
+    "x": 540,
+    "y": 760,
+    "em": 1.294
+   },
+   "camera": "fixa",
+   "corte_direto": true,
+   "ajuste_escala": {
+    "pessoa": 0.1013
+   },
+   "dentro": 0.8,
+   "arvores": false
+  },
+  {
+   "ini": 92.88,
+   "fim": 100.62,
+   "molde": 6,
+   "nome": "cais",
+   "ceu": "cinza",
+   "chao": "madeira",
+   "fundo": [
+    "plataforma_estacao"
+   ],
+   "pecas": [
+    "barcoEletrico",
+    "placasCobre",
+    "aparelhoMensagem"
+   ],
+   "pessoas": [
+    {
+     "quem": "ana",
+     "expressao": "triste",
+     "pose": "bracosAoLado"
+    }
+   ],
+   "sai_em": 1.227,
+   "rotulo": {
+    "texto": "PORÕES QUASE VAZIOS",
+    "x": 540,
+    "y": 760,
+    "em": 2.17
+   },
+   "camera": "fixa",
+   "corte_direto": true
+  },
+  {
+   "ini": 100.62,
+   "fim": 106.99,
+   "molde": 12,
+   "nome": "escolhas",
+   "opcoes": [
+    {
+     "texto": "BUSCAR MAIS MINÉRIO",
+     "pecas": [
+      "placasCobre"
+     ],
+     "pessoa": "ana",
+     "chao": "pedra",
+     "ceu": "noite",
+     "em": 0.4
+    },
+    {
+     "texto": "REPARAR OS CABOS",
+     "pecas": [
+      "aparelhoMensagem"
+     ],
+     "pessoa": "voceHoje",
+     "chao": "pedra",
+     "ceu": "noite",
+     "em": 3.37
+    }
+   ],
+   "corte_direto": true,
+   "camera": "fixa"
+  },
+  {
+   "ini": 106.99,
+   "fim": 112.612,
+   "molde": 12,
+   "nome": "fim",
+   "opcoes": [
+    {
+     "texto": "BUSCAR MAIS MINÉRIO",
+     "pecas": [
+      "placasCobre"
+     ],
+     "pessoa": "ana",
+     "chao": "pedra",
+     "ceu": "noite"
+    },
+    {
+     "texto": "REPARAR OS CABOS",
+     "pecas": [
+      "aparelhoMensagem"
+     ],
+     "pessoa": "voceHoje",
+     "chao": "pedra",
+     "ceu": "noite"
+    }
+   ],
+   "cartao": true,
+   "pergunta": "QUAL MISSÃO O PORTO PREPARA?",
+   "corte_direto": true,
+   "camera": "fixa"
+  }
+ ]
+}
